@@ -26,12 +26,23 @@ The earlier date of 18 March 2025 was [repealed](docs/official/gazettes/Gazette-
 
 ## Install
 
-**Claude Code** (terminal or IDE):
+**Claude Code in the terminal**, inside a Claude Code session:
 
 ```
 /plugin marketplace add nisalgunawardhana/pdpa-lk-skill
 /plugin install pdpa-lk@pdpa-lk-skills
 ```
+
+**Claude Code in VS Code:** type `/plugins` in the chat box, add the marketplace `nisalgunawardhana/pdpa-lk-skill`, then install `pdpa-lk`.
+
+**If you see `/plugin isn't available in this environment`**, run these in your system terminal instead (needs the [Claude Code CLI](https://code.claude.com/docs/en/setup)):
+
+```bash
+claude plugin marketplace add nisalgunawardhana/pdpa-lk-skill
+claude plugin install pdpa-lk@pdpa-lk-skills
+```
+
+Then start a new conversation so the skill is loaded.
 
 **Or copy the folder** for a single user:
 
