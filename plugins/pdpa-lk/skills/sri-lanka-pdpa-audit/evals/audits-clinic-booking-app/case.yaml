@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audits-clinic-booking-app
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A report marked Not ready that identifies health and children's data, security gaps and the missing privacy notice, with section citations, and keeps undated duties separate.

@@ -1,0 +1,12 @@
+{
+  "name": "pdpa-lk-skills",
+  "owner": { "name": "Nisal Gunawardhana" },
+  "description": "Skills for Sri Lanka's Personal Data Protection Act",
+  "plugins": [
+    {
+      "name": "pdpa-lk",
+      "source": "./plugins/pdpa-lk",
+      "description": "Audit a project for readiness under Sri Lanka's Personal Data Protection Act (No. 9 of 2022, amended 2025)"
+    }
+  ]
+}

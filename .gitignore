@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.zip
+*.skill
+evals/results/
+pdpa-lk-audit-report.md

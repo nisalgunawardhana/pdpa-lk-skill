@@ -1,0 +1,8 @@
+{
+  "name": "pdpa-lk",
+  "version": "1.0.0",
+  "description": "Audit a project for readiness under Sri Lanka's Personal Data Protection Act (No. 9 of 2022, amended 2025)",
+  "author": { "name": "Nisal Gunawardhana" },
+  "license": "MIT",
+  "keywords": ["pdpa", "sri-lanka", "privacy", "compliance", "data-protection"]
+}
